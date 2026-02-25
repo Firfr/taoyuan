@@ -31,6 +31,6 @@ LABEL 镜像制作者="https://space.bilibili.com/17547201"
 LABEL GitHub主页="https://github.com/Firfr/taoyuan"
 LABEL Gitee主页="https://gitee.com/firfe/taoyuan"
 
-# docker buildx build --platform linux/amd64 --tag firfe/taoyuan:1.8.0 --load .
-# docker buildx build --platform linux/arm64 --tag firfe/taoyuan:1.8.0-arm64 --load .
+# docker buildx build --platform linux/amd64 --tag firfe/taoyuan:1.9.1 --load .
+# docker buildx build --platform linux/arm64 --tag firfe/taoyuan:1.9.1-arm64 --load .
 

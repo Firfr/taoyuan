@@ -15,7 +15,7 @@
 如果镜像拉取失败，请B站发私信，或提issues，  
 华为云上的镜像仓库默认推送的镜像不是公开的，有可能是我忘记设置公开了。
 
-当前制作镜像版本(或截止更新日期)：1.8.0
+当前制作镜像版本(或截止更新日期)：1.9.1
 
 首先感谢原作者的开源。  
 原项目没有docker镜像，我制作了docker镜像。只有 1.5M 左右。
@@ -39,20 +39,20 @@
 - 国内仓库
   - AMD64镜像
     ```bash
-    swr.cn-north-4.myhuaweicloud.com/firfe/taoyuan:1.8.0
+    swr.cn-north-4.myhuaweicloud.com/firfe/taoyuan:1.9.1
     ```
   - ARM64镜像
     ```bash
-    swr.cn-north-4.myhuaweicloud.com/firfe/taoyuan:1.8.0-arm64
+    swr.cn-north-4.myhuaweicloud.com/firfe/taoyuan:1.9.1-arm64
     ```
 - DockerHub仓库
   - AMD64镜像
     ```bash
-    firfe/taoyuan:1.8.0
+    firfe/taoyuan:1.9.1
     ```
   - ARM64镜像
     ```bash
-    firfe/taoyuan:1.8.0-arm64
+    firfe/taoyuan:1.9.1-arm64
     ```
 
 ## 部署
@@ -67,7 +67,7 @@ docker run -d \
 --log-opt max-size=1m \
 --log-opt max-file=1 \
 -p 5179:5179 \
-swr.cn-north-4.myhuaweicloud.com/firfe/taoyuan:1.8.0
+swr.cn-north-4.myhuaweicloud.com/firfe/taoyuan:1.9.1
 ```
 
 ### compose 文件部署 👍推荐
@@ -78,7 +78,7 @@ name: taoyuan
 services:
   taoyuan:
     container_name: taoyuan
-    image: swr.cn-north-4.myhuaweicloud.com/firfe/taoyuan:1.8.0-arm64
+    image: swr.cn-north-4.myhuaweicloud.com/firfe/taoyuan:1.9.1-arm64
     network_mode: bridge
     restart: always
     logging:
